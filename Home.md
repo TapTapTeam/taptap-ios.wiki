@@ -32,7 +32,7 @@
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
 ### 🚨 문제 해결
-- [Trouble Shooting](./Troubleshooting)
+- [Trouble Shooting](https://github.com/TapTapTeam/taptap-ios/wiki/Trouble-Shooting)
 - [자주 발생하는 Extension 오류](./Extension-Issues)
 
 ### 🎨 디자인 시스템
