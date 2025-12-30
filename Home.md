@@ -32,7 +32,7 @@
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
 ### 🚨 문제 해결
-- [Troubleshooting](./Troubleshooting)
+- [Trouble Shooting](./Troubleshooting)
 - [자주 발생하는 Extension 오류](./Extension-Issues)
 
 ### 🎨 디자인 시스템
