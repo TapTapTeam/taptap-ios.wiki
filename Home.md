@@ -43,7 +43,7 @@
 - [Release Notes](./Release-Notes)
 
 ### 🍀 Git Flow
-- [Team Culture](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
+- [Team Culture](https://github.com/TapTapTeam/taptap-ios/wiki/Git-Flow)
 
 ### 🗞️ Documents
 - [Team Blog](https://ada13team.tistory.com/)
