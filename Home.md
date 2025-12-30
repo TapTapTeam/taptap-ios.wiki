@@ -21,9 +21,9 @@
 - [AppGroup 데이터 스펙(JSON)](./Data-Spec)
 
 ### 🧩 Feature 문서 (TCA)
-- [HighlightFeature](./HighlightFeature)
-- [ScrapFeature](./ScrapFeature)
-- [LibraryFeature](./LibraryFeature)
+- [HomeFeature](./HighlightFeature)
+- [LinkListFeature](./ScrapFeature)
+- [SearchFeature](./LibraryFeature)
 - [SettingsFeature](./SettingsFeature)
 
 ### 🛠 개발 가이드
