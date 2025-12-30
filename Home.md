@@ -28,7 +28,7 @@
 
 ### 🛠 개발 가이드
 - [Build & Setup Guide](./Build-Setup)
-- [Tuist 사용 가이드](./Tuist-Guide)
+- [Tuist 사용 가이드](https://github.com/TapTapTeam/taptap-ios/wiki/Tuist-Guide)
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
 ### 🚨 문제 해결
