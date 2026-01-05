@@ -32,8 +32,8 @@
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
 ### 🚨 문제 해결
-- [ModelContainer 충돌 문제](https://ada13team.tistory.com/2)
-- [LinkNavigator item 디코딩 시 Base64 문자열 처리 오류](https://ada13team.tistory.com/3)
+- [01. ModelContainer 충돌 문제](https://ada13team.tistory.com/2)
+- [02. LinkNavigator item 디코딩 시 Base64 문자열 처리 오류](https://ada13team.tistory.com/3)
 
 ### 🎨 디자인 시스템
 - [DesignSystem 모듈 구조](./DesignSystem)
