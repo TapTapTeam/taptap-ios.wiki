@@ -32,8 +32,8 @@
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
 ### 🚨 문제 해결
-- [Trouble Shooting](https://github.com/TapTapTeam/taptap-ios/wiki/Trouble-Shooting)
-- [자주 발생하는 Extension 오류](./Extension-Issues)
+- [ModelContainer 충돌 문제](https://ada13team.tistory.com/2)
+- [LinkNavigator item 디코딩 시 Base64 문자열 처리 오류](https://ada13team.tistory.com/3)
 
 ### 🎨 디자인 시스템
 - [DesignSystem 모듈 구조](./DesignSystem)
@@ -45,7 +45,7 @@
 ### 🍀 Git Flow
 - [Team Culture](https://github.com/TapTapTeam/taptap-ios/wiki/Git-Flow)
 
-### 🗞️ Documents
-- [Team Blog](https://ada13team.tistory.com/)
+### 🗞️ 개발 일지
+- [01. TapTap 리팩토링을 시작하다. - 도식화 및 문서화](https://ada13team.tistory.com/4)
 
 ---
