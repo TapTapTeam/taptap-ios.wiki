@@ -13,7 +13,7 @@
 ### 🌐 Safari & Share Extension
 - [Safari Extension 구조](./Safari-Extension)
 - [Share Extension 동작 방식](./Share-Extension)
-- [Extension → App 데이터 전달(App Group)](./AppGroup-DataFlow)
+- [Extension → App 데이터 전달(App Group)](https://yeoseongil.tistory.com/200)
 
 ### 🗂 Data & Storage
 - [SwiftData 모델링](./SwiftData)
