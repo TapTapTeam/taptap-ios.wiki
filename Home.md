@@ -14,7 +14,7 @@
 - [Safari Extension 구조](./Safari-Extension)
 - [Share Extension 동작 방식](./Share-Extension)
 - [Extension → App 데이터 전달(App Group)](https://yeoseongil.tistory.com/200)
-- [Share Extension에서 Safari Extension 데이터를 추출하는 방법] (https://yeoseongil.tistory.com/201)
+- [Share Extension에서 Safari Extension 데이터를 추출하는 방법](https://yeoseongil.tistory.com/201)
 
 ### 🗂 Data & Storage
 - [SwiftData 모델링](./SwiftData)
