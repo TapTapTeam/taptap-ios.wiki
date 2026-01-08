@@ -28,7 +28,7 @@
 - [AddLinkFeature](./AddLinkFeature)
 - [OriginalFeature](./OriginalFeature)
 - [SearchFeature](./SearchFeature)
-- [MyCategory](./MyCategoryFeature)
+- [MyCategoryFeature](./MyCategoryFeature)
 - [SettingsFeature](./SettingsFeature)
 
 ### 🛠 개발 가이드
