@@ -27,7 +27,7 @@
 - [LinkDetailFeature](./LinkDetailFeature)
 - [AddLinkFeature](./AddLinkFeature)
 - [OriginalFeature](./OriginalFeature)
-- [SearchFeature](./SearchFeature)
+- [검색 기능](./검색 기능)
 - [MyCategoryFeature](./MyCategoryFeature)
 - [SettingsFeature](./SettingsFeature)
 
