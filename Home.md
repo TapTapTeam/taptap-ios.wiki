@@ -22,7 +22,7 @@
 - [AppGroup 데이터 스펙(JSON)](./Data-Spec)
 
 ### 🧩 Feature 문서 (TCA)
-- [HomeFeature](./HighlightFeature)
+- [HomeFeature](./HomeFeature)
 - [LinkListFeature](./ScrapFeature)
 - [SearchFeature](./LibraryFeature)
 - [SettingsFeature](./SettingsFeature)
