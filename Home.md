@@ -23,8 +23,12 @@
 
 ### 🧩 Feature 문서 (TCA)
 - [HomeFeature](./HomeFeature)
-- [LinkListFeature](./ScrapFeature)
-- [SearchFeature](./LibraryFeature)
+- [LinkListFeature](./LinkListFeature)
+- [LinkDetailFeature](./LinkDetailFeature)
+- [AddLinkFeature](./AddLinkFeature)
+- [OriginalFeature](./OriginalFeature)
+- [SearchFeature](./SearchFeature)
+- [MyCategory](./MyCategoryFeature)
 - [SettingsFeature](./SettingsFeature)
 
 ### 🛠 개발 가이드
