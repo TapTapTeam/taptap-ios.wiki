@@ -53,4 +53,7 @@
 ### 🗞️ 리팩토링
 - [01. TapTap 리팩토링을 시작하다. - 도식화 및 문서화](https://yeoseongil.tistory.com/198)
 
+### 🤖 LLM
+- [LLM 작업 로그](./LLM-작업-로그)
+
 ---
