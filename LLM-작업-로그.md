@@ -69,4 +69,8 @@ macOS 분기는 전부 `!('ontouchend' in window)` 가드로 격리:
 
 - 파이프라인: `tuist generate` → `fastlane macos beta version:X.Y.Z` (match appstore + installer 인증서 → 아카이브 → 업로드)
 - **지뢰 1: 익스텐션-앱 버전 불일치.** 앱 익스텐션의 `CFBundleShortVersionString`은 부모 앱과 일치해야 한다. `TapTapMac` 타겟이 Tuist 기본 Info.plist(1.0/1)를 쓰고 있어 `$(MARKETING_VERSION)` 주입이 앱에는 적용되지 않았고 export가 거부됨 → 앱 타겟 `infoPlist`에 `CFBundleShortVersionString`/`CFBundleVersion` 키 명시로 해결.
-- **지뢰 2: 익스텐션 프로파일에 App Groups 누락.** 개발자 포털에서 번들 ID를 등록만 하고 App Groups capability를 켜지 않으면, match가 만든 프로파일에 `com.apple.security.application-groups` entitlement가 없어 export가 거부된다 (`doesn't support the ... App Group`). 개발용/앱스토어용 식별자 **양쪽 모두** App Groups를 켜고 그룹을 지정해야 하며, capability 변경 후에는 `match --force`로 프로파일 재생성이 필요하다.
+- **지뢰 2: 익스텐션 프로파일에 App Groups 누락.** 번들 ID를 등록만 하고 App Groups capability를 켜지 않으면 match가 만든 프로파일에 `com.apple.security.application-groups` entitlement가 없어 export가 거부된다 (`doesn't support the ... App Group`). 해결 절차:
+  1. **capability 활성화는 ASC API로 가능**: `POST /v1/bundleIdCapabilities` (`capabilityType: APP_GROUPS`). 단, 이 상태의 프로파일은 `TEAMID.*` 와일드카드만 담겨서 `group.*` 형식 그룹은 **여전히 거부**된다.
+  2. **특정 그룹 연결은 API 미지원** (`/v1/appGroups` 없음) → 개발자 포털에서 식별자 → App Groups → Configure → 그룹 체크 (수동 필수).
+  3. `MATCH_FORCE=true fastlane macos release`로 프로파일 재생성 → entitlement에 그룹이 명시됐는지 확인: `security cms -D -i <profile> | plutil -extract Entitlements xml1 -o - -`
+- **결과**: v1.1.0 (build 1) 업로드 성공 (2026-08-07). 버전 키 수정은 PR #129.
